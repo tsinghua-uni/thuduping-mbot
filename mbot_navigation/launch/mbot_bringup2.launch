@@ -6,7 +6,7 @@
     </node>
    
     <!-- 启动rplidar -->
-    <include file="$(find rplidar_ros)/launch/rplidar.launch" />
+    <include file="$(find rplidar_ros)/launch/rplidar2.launch" />
     
     <!-- 启动小车urdf -->
     <param
